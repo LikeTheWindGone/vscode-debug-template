@@ -1,0 +1,11 @@
+{
+    "cmake.generator": "Unix Makefiles",
+    
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    
+    "cmake.configureOnEdit": true,
+    
+    "cmake.configureArgs": [
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
+    ]
+}
